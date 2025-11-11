@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Celebvest|Create your Account</title>
+    <link rel="shortcut icon" href="statics/img/invest2.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="body">
+    <div class="create-container">
+      <img src="statics/img/invest2.png" height="60px" alt="" />
+      <h3>Create Your Account</h3>
+      <form action="index.html" method="post">
+        <input
+          type="text"
+          name="Firstname"
+          placeholder="First Name"
+          required
+          class="create-input"
+        />
+        <br />
+        <br />
+        <input
+          type="text"
+          name="Lastname"
+          placeholder="Last Name"
+          class="create-input"
+          required
+        />
+        <br />
+        <br />
+        <input
+          type="email"
+          name="Email"
+          placeholder="Enter your email"
+          required
+          class="create-input"
+        />
+        <br />
+        <br />
+        <input
+          type="tel"
+          name="Phone"
+          placeholder="Enter your Phone Number"
+          required
+          class="create-input"
+        />
+        <br />
+        <br />
+        <input
+          type="password"
+          name="password"
+          placeholder="Enter your password"
+          pattern=".{8,}"
+          title="Password Must be 8 chracter long"
+          class="create-input"
+          required
+        />
+        <br />
+        <br />
+        <label for="Gender">Select your Gender</label>
+        <select name="gender" id="Gender" class="create-input" required>
+          <option value="Male" class="create-input">Male</option>
+          <option value="Female" class="create-input">Female</option>
+        </select>
+        <br />
+        <button type="submit">Sign Up</button>
+        <br />
+
+      <p>Already have an account <a href="login.html">login</a></p>
+    </div>
+  </body>
+</html>
